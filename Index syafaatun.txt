@@ -1,0 +1,16 @@
+<html>
+    <head></head>
+    <body>website pertamaku</body>
+    </html>
+
+
+<h1>style="color red;">hello word,nama saya syafaatun nisa al ilmi</h1><p> ini adalah hari pertama saya belajar HTML. saya siap menjadi programer RPL yang hebat</p>
+
+
+
+<h3>style="color:blue;">Biodata singkat:</h3>
+   <ul>
+     <li>Nama Lengkap:Syafaatun nisa al ilmi</li>
+     <li>kelas:X RPL(B)<li>
+     <li>Hobi:Bersepedah<li>
+   </ul>
